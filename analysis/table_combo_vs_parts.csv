@@ -1,0 +1,7 @@
+﻿combo,above_parts_mean,above_both_parts
+IoUDice,5,4
+IoUBCE,9,8
+IoUFocal,9,7
+DiceBCE,9,5
+DiceFocal,9,6
+BCEFocal,4,2

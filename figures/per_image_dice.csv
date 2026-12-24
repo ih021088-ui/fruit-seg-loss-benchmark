@@ -1,0 +1,590 @@
+fruit,image,part,combo,dice_part,dice_combo,diff
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (10)_61.png,IoU,IoUBCE,0.7917276547523491,0.8435948361469712,0.0518671813946221
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (105)_121.png,IoU,IoUBCE,0.7930623389608892,0.7744238004507075,-0.018638538510181712
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (105)_361.png,IoU,IoUBCE,0.750406825878524,0.7746710026441358,0.024264176765611767
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (105)_421.png,IoU,IoUBCE,0.7045562863406729,0.7109986520680115,0.006442365727338584
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (105)_481.png,IoU,IoUBCE,0.7774497546830842,0.7880247909326314,0.010575036249547254
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (105)_541.png,IoU,IoUBCE,0.7918096723868955,0.8113916452375483,0.019581972850652773
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_1.png,IoU,IoUBCE,0.8373699172763516,0.8518434510945156,0.014473533818164075
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_121.png,IoU,IoUBCE,0.7725310385097687,0.8105538849548938,0.0380228464451251
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_181.png,IoU,IoUBCE,0.6780122793553338,0.7738755602878291,0.0958632809324953
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_241.png,IoU,IoUBCE,0.7180668934856571,0.7775556974079384,0.059488803922281286
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_301.png,IoU,IoUBCE,0.7985238650856104,0.8361745946779652,0.037650729592354826
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_361.png,IoU,IoUBCE,0.793439133564967,0.8039064666194276,0.01046733305446057
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_421.png,IoU,IoUBCE,0.8535190578700772,0.8730110238340574,0.019491965963980173
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_481.png,IoU,IoUBCE,0.8188521017379934,0.8297758804695837,0.010923778731590339
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_541.png,IoU,IoUBCE,0.7058041685011506,0.7704643499332453,0.06466018143209473
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (110)_61.png,IoU,IoUBCE,0.764333254176588,0.8131788829304102,0.048845628753822146
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (112)_181.png,IoU,IoUBCE,0.8212641359116822,0.8263182473452315,0.00505411143354928
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (112)_301.png,IoU,IoUBCE,0.7470747662534151,0.8047608047608048,0.057686038507389736
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (112)_361.png,IoU,IoUBCE,0.7607122804203096,0.7640428285680668,0.0033305481477572396
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (112)_421.png,IoU,IoUBCE,0.7537108135070588,0.7703890071608284,0.016678193653769546
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (112)_61.png,IoU,IoUBCE,0.6797323578440452,0.6097622596700437,-0.06997009817400146
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (114)_181.png,IoU,IoUBCE,0.8437603725094123,0.8255823042050962,-0.01817806830431612
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (114)_61.png,IoU,IoUBCE,0.8611861153583396,0.8674987879734094,0.0063126726150698476
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (120)_61.png,IoU,IoUBCE,0.8370006610633677,0.8556019188736552,0.01860125781028754
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (121)_1.png,IoU,IoUBCE,0.7542300945051214,0.773148082911776,0.018917988406654596
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (121)_61.png,IoU,IoUBCE,0.8027233796853197,0.8216578483245149,0.018934468639195234
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (123)_1.png,IoU,IoUBCE,0.7912757021748295,0.8246282695107389,0.03335256733590941
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (123)_61.png,IoU,IoUBCE,0.7848572918995455,0.8273957755383802,0.04253848363883472
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (127)_1.png,IoU,IoUBCE,0.797258383428215,0.8742905537788677,0.07703217035065268
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (127)_61.png,IoU,IoUBCE,0.8493248080578666,0.8827336795252225,0.03340887146735594
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (144)_1.png,IoU,IoUBCE,0.8518333968402849,0.8654266398684451,0.013593243028160229
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (144)_121.png,IoU,IoUBCE,0.7424421113188552,0.7750160625464732,0.03257395122761797
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (144)_181.png,IoU,IoUBCE,0.7612421859245816,0.7724547732583343,0.011212587333752744
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (144)_241.png,IoU,IoUBCE,0.7718358292587447,0.7802304330552244,0.008394603796479716
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (144)_61.png,IoU,IoUBCE,0.8211268409635804,0.8406536273684111,0.019526786404830743
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (145)_1.png,IoU,IoUBCE,0.7707069314212172,0.7731306554003289,0.002423723979111725
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (145)_181.png,IoU,IoUBCE,0.6976860694492282,0.7779620094830846,0.08027594003385641
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (145)_61.png,IoU,IoUBCE,0.7641464399809055,0.7800405433744204,0.015894103393514936
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (151)_1.png,IoU,IoUBCE,0.798276125678465,0.8252002564814195,0.026924130802954527
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (151)_181.png,IoU,IoUBCE,0.7575135251114959,0.7497808058301627,-0.0077327192813332335
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (151)_361.png,IoU,IoUBCE,0.8291938539254894,0.8064967024313416,-0.02269715149414775
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (158)_1.png,IoU,IoUBCE,0.7588679054225103,0.7630092179601546,0.0041413125376443816
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (172)_1.png,IoU,IoUBCE,0.8412175297624558,0.8485376338043997,0.007320104041943942
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (172)_121.png,IoU,IoUBCE,0.7540496734056079,0.8062310179288723,0.052181344523264395
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (172)_181.png,IoU,IoUBCE,0.8062874650326362,0.8159975630497417,0.00971009801710554
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (172)_61.png,IoU,IoUBCE,0.8005892779043805,0.823433142014153,0.02284386410977246
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (174)_1.png,IoU,IoUBCE,0.8196989371423075,0.8618456977923395,0.04214676065003209
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (174)_121.png,IoU,IoUBCE,0.8631667002308181,0.8760852573987621,0.01291855716794399
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (174)_61.png,IoU,IoUBCE,0.8499820849449227,0.8538881003959065,0.0039060154509837908
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (37)_1.png,IoU,IoUBCE,0.9276797170302042,0.9415952946032401,0.013915577573035853
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (37)_61.png,IoU,IoUBCE,0.9132895248070003,0.9626677069728785,0.04937818216587819
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (48)_1.png,IoU,IoUBCE,0.8886402900110454,0.8794145904516987,-0.009225699559346712
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (48)_61.png,IoU,IoUBCE,0.8498577154459884,0.9133983260109675,0.06354061056497906
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (60)_1.png,IoU,IoUBCE,0.7591724501064055,0.8109281229116077,0.0517556728052021
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (60)_241.png,IoU,IoUBCE,0.8261893451653005,0.8284618923477994,0.0022725471824989185
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (60)_61.png,IoU,IoUBCE,0.8425021310078028,0.8485549876233646,0.006052856615561764
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (71)_1.png,IoU,IoUBCE,0.8436663233779609,0.9005751848808545,0.05690886150289365
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (71)_61.png,IoU,IoUBCE,0.6160831672969274,0.8209027064957056,0.20481953919877827
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (8)_1.png,IoU,IoUBCE,0.8325259515570934,0.885086627740021,0.05256067618292759
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_1.png,IoU,IoUBCE,0.8443149842804921,0.8908776673112134,0.04656268303072131
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_121.png,IoU,IoUBCE,0.8572930776359877,0.8649507866944465,0.00765770905845875
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_181.png,IoU,IoUBCE,0.6982784062961142,0.7790773957149943,0.0807989894188802
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_241.png,IoU,IoUBCE,0.8481558737081635,0.910589485217218,0.062433611509054576
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_301.png,IoU,IoUBCE,0.6424183377987064,0.6787541886380757,0.0363358508393693
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_361.png,IoU,IoUBCE,0.8208295524397741,0.8447711021849984,0.023941549745224333
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_421.png,IoU,IoUBCE,0.48230428928640123,0.7105273354256267,0.2282230461392255
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_481.png,IoU,IoUBCE,0.7925341206953692,0.8481906320651345,0.05565651136976524
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_541.png,IoU,IoUBCE,0.8455508262034768,0.8779454273045084,0.03239460110103165
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_601.png,IoU,IoUBCE,0.8922305764411027,0.8898272876989992,-0.002403288742103493
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (81)_61.png,IoU,IoUBCE,0.8038950789850323,0.8212996633906966,0.01740458440566428
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (86)_1.png,IoU,IoUBCE,0.9021745961913142,0.8898430790850184,-0.012331517106295875
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (9)_1.png,IoU,IoUBCE,0.8198387809652096,0.829620573181093,0.009781792215883378
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (9)_61.png,IoU,IoUBCE,0.8590516272703128,0.8556034267321091,-0.003448200538203716
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (93)_1.png,IoU,IoUBCE,0.9761644985312631,0.9700074176708513,-0.006157080860411779
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (94)_1.png,IoU,IoUBCE,0.7780469307965866,0.7997325484592038,0.02168561766261723
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (94)_121.png,IoU,IoUBCE,0.7610865671641791,0.8184351757069401,0.057348608542761026
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (94)_181.png,IoU,IoUBCE,0.6886656330378828,0.7107249282869635,0.02205929524908079
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 1 Video (94)_61.png,IoU,IoUBCE,0.7903697467821618,0.811740684569585,0.021370937787423272
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (10)_1.png,IoU,IoUBCE,0.9358044328762282,0.8685562625472115,-0.06724817032901664
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (10)_121.png,IoU,IoUBCE,0.720329491672387,0.7615127347568819,0.041183243084494836
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (10)_181.png,IoU,IoUBCE,0.8165842576506749,0.8667677223763143,0.05018346472563939
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (10)_241.png,IoU,IoUBCE,0.9494155139006196,0.9509733753220727,0.0015578614214530884
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (10)_301.png,IoU,IoUBCE,0.9327565544300889,0.932252398991457,-0.0005041554386319147
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (10)_361.png,IoU,IoUBCE,0.9018950153702479,0.93122716095933,0.029332145589082148
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1.png,IoU,IoUBCE,0.7759046342667701,0.818641684471959,0.04273705020518881
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1021.png,IoU,IoUBCE,0.8002049269296563,0.8178765176956859,0.017671590766029643
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1081.png,IoU,IoUBCE,0.7727513347550554,0.8255676252576792,0.05281629050262382
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1141.png,IoU,IoUBCE,0.8440366972477065,0.8647600023048998,0.02072330505719333
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1201.png,IoU,IoUBCE,0.7295950457206445,0.7708841089392329,0.041289063218588384
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_121.png,IoU,IoUBCE,0.8646658883318453,0.8890179806362379,0.024352092304392614
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1261.png,IoU,IoUBCE,0.7988391109934676,0.8570214453667243,0.058182334373256706
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1321.png,IoU,IoUBCE,0.8215850564993467,0.8298067205659424,0.008221664066595746
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1381.png,IoU,IoUBCE,0.8107474164864216,0.8609748246700676,0.050227408183646016
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1441.png,IoU,IoUBCE,0.8854911489066296,0.8890880104267278,0.0035968615200981935
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1501.png,IoU,IoUBCE,0.8498651286212416,0.8750754510294874,0.025210322408245722
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1561.png,IoU,IoUBCE,0.7981314563500101,0.8001543110653894,0.0020228547153792187
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1621.png,IoU,IoUBCE,0.8636909979846908,0.8716992226979547,0.0080082247132639
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1681.png,IoU,IoUBCE,0.7630187425597298,0.7926378682782775,0.029619125718547745
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1741.png,IoU,IoUBCE,0.772144305159075,0.7741808050565535,0.002036499897478561
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1801.png,IoU,IoUBCE,0.8016707251457447,0.8039357335259759,0.002265008380231248
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_181.png,IoU,IoUBCE,0.8377759696229997,0.8294661110676661,-0.008309858555333616
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1861.png,IoU,IoUBCE,0.8262371494419556,0.865587295039703,0.03935014559774741
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1921.png,IoU,IoUBCE,0.8215924686910276,0.8486278976796657,0.02703542898863809
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_1981.png,IoU,IoUBCE,0.6913181384051221,0.732774708185444,0.04145656978032186
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_2041.png,IoU,IoUBCE,0.8015772068176037,0.835153344344499,0.033576137526895256
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_241.png,IoU,IoUBCE,0.8103460427091409,0.8273574956985069,0.017011452989366016
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_301.png,IoU,IoUBCE,0.8502345320527138,0.8831802695023755,0.03294573744966167
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_361.png,IoU,IoUBCE,0.8576887459180192,0.8957922519188181,0.038103506000798815
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_421.png,IoU,IoUBCE,0.8876114437791085,0.8927005974046184,0.005089153625509879
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_481.png,IoU,IoUBCE,0.8525363181709931,0.8518114308761774,-0.0007248872948156793
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_541.png,IoU,IoUBCE,0.7618872677652986,0.7838312397932246,0.021943972027925973
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_601.png,IoU,IoUBCE,0.8303433861654095,0.8231878073016815,-0.007155578863727974
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_61.png,IoU,IoUBCE,0.8546229075418491,0.8707811656110375,0.016158258069188358
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_661.png,IoU,IoUBCE,0.8194253673772743,0.8148751062636787,-0.004550261113595688
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_721.png,IoU,IoUBCE,0.8185729098490252,0.8481242101462357,0.029551300297210537
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_781.png,IoU,IoUBCE,0.7410901467505241,0.76649503453031,0.02540488777978589
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_841.png,IoU,IoUBCE,0.7307623702329563,0.745259659326963,0.014497289094006716
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_901.png,IoU,IoUBCE,0.8852984989114243,0.8997755680421997,0.0144770691307754
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (11)_961.png,IoU,IoUBCE,0.8948162326921677,0.9200885020099928,0.025272269317825113
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (15)_1.png,IoU,IoUBCE,0.7636038072313913,0.7814684670747788,0.017864659843387476
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (15)_121.png,IoU,IoUBCE,0.7768535177699372,0.8035631416314842,0.02670962386154707
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (15)_61.png,IoU,IoUBCE,0.8373593102086487,0.8537476466531213,0.016388336444472573
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (17)_1.png,IoU,IoUBCE,0.8246761638103443,0.8461151811407532,0.021439017330408983
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (17)_121.png,IoU,IoUBCE,0.8097327724480222,0.8238048568006098,0.014072084352587555
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (17)_181.png,IoU,IoUBCE,0.7688867542733865,0.8038736381740794,0.03498688390069293
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (17)_241.png,IoU,IoUBCE,0.8304790980934663,0.8589197186388766,0.0284406205454103
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (17)_301.png,IoU,IoUBCE,0.8565955635434895,0.8604442102326446,0.0038486466891550775
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (17)_361.png,IoU,IoUBCE,0.8573151739090604,0.8519154070974667,-0.005399766811593709
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (17)_61.png,IoU,IoUBCE,0.67289283564118,0.8474159629272423,0.17452312728606234
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_1.png,IoU,IoUBCE,0.8588937268182552,0.8725698335688382,0.013676106750583061
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_121.png,IoU,IoUBCE,0.8363914164495314,0.7926837541893377,-0.043707662260193736
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_181.png,IoU,IoUBCE,0.858135298003964,0.8175192985702098,-0.04061599943375427
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_241.png,IoU,IoUBCE,0.8743439944548965,0.8899632912525741,0.015619296797677595
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_301.png,IoU,IoUBCE,0.9154621416813108,0.9062874230281386,-0.00917471865317221
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_361.png,IoU,IoUBCE,0.6945260816111469,0.6963459902082897,0.0018199085971427609
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_421.png,IoU,IoUBCE,0.8184097835731646,0.8037245284523667,-0.01468525512079788
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_481.png,IoU,IoUBCE,0.9006360610354942,0.9064440598595134,0.005807998824019167
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_541.png,IoU,IoUBCE,0.8314423433444568,0.8679520141761473,0.036509670831690544
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (21)_61.png,IoU,IoUBCE,0.8417610789326176,0.8487772123268307,0.007016133394213031
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (9)_121.png,IoU,IoUBCE,0.9104041748025782,0.9246152271098522,0.014211052307274041
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (9)_181.png,IoU,IoUBCE,0.7534919156861085,0.6831307685278261,-0.07036114715828246
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (9)_241.png,IoU,IoUBCE,0.626112551685472,0.631435842019033,0.005323290333561048
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (9)_301.png,IoU,IoUBCE,0.8428695904734244,0.8459863550587894,0.0031167645853650283
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (9)_421.png,IoU,IoUBCE,0.2586073500967118,0.18365553602811951,-0.0749518140685923
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (9)_481.png,IoU,IoUBCE,0.7842860852468746,0.6463937943555043,-0.13789229089137034
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 2 Video (9)_541.png,IoU,IoUBCE,0.01724984318324379,0.01635899744859673,-0.0008908457346470597
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_1021.png,IoU,IoUBCE,0.9051651858033479,0.9139017041890961,0.008736518385748182
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_421.png,IoU,IoUBCE,0.8293848022973271,0.8378578804743324,0.008473078177005267
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_541.png,IoU,IoUBCE,0.7933532068583248,0.6787647640618582,-0.11458844279646663
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_601.png,IoU,IoUBCE,0.8874825038365082,0.913037316390627,0.025554812554118844
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_661.png,IoU,IoUBCE,0.9111794836634356,0.9025529994458694,-0.008626484217566177
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_781.png,IoU,IoUBCE,0.8925510115732056,0.8830500259071687,-0.009500985666036854
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_841.png,IoU,IoUBCE,0.8823711997037634,0.899990082753909,0.017618883050145584
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (102)_901.png,IoU,IoUBCE,0.8034699016181834,0.8589991236071614,0.05552922198897792
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (115)_121.png,IoU,IoUBCE,0.963088154653266,0.9622886333774043,-0.0007995212758616921
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (115)_181.png,IoU,IoUBCE,0.9513910174897651,0.9502995079189108,-0.0010915095708542433
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (115)_241.png,IoU,IoUBCE,0.9765470299722777,0.9266177847246049,-0.04992924524767284
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (115)_301.png,IoU,IoUBCE,0.948860012755102,0.9526418106874921,0.003781797932390085
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (115)_601.png,IoU,IoUBCE,0.9235194295031683,0.9682124410509769,0.04469301154780858
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (115)_61.png,IoU,IoUBCE,0.9565167176762719,0.9494725557238243,-0.007044161952447614
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (2)_241.png,IoU,IoUBCE,0.9118008766305433,0.9281652872463316,0.016364410615788305
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (36)_1.png,IoU,IoUBCE,0.4262508620029117,0.6041760620546586,0.1779252000517469
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (39)_241.png,IoU,IoUBCE,0.9379777320163345,0.881352642000233,-0.0566250900161015
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (59)_241.png,IoU,IoUBCE,0.9057605718794968,0.9230420397787514,0.017281467899254666
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (59)_301.png,IoU,IoUBCE,0.9353723492242035,0.9405192814424858,0.005146932218282219
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (59)_361.png,IoU,IoUBCE,0.9283114712195043,0.9644860126240309,0.03617454140452658
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (59)_481.png,IoU,IoUBCE,0.9029307114670914,0.926790879060838,0.02386016759374665
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (59)_541.png,IoU,IoUBCE,0.9274499743458183,0.9100754726813212,-0.017374501664497166
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (79)_1.png,IoU,IoUBCE,0.8991609927520317,0.9505300027652318,0.051369010013200156
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (79)_121.png,IoU,IoUBCE,0.9075111263794587,0.9347264228759967,0.027215296496537977
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (79)_181.png,IoU,IoUBCE,0.8169742032007979,0.8352898352898352,0.018315632089037304
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (79)_241.png,IoU,IoUBCE,0.8897979655491294,0.9159494254862103,0.0261514599370809
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (79)_301.png,IoU,IoUBCE,0.8356195818459969,0.8183016712077646,-0.017317910638232292
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (79)_61.png,IoU,IoUBCE,0.9181824935566643,0.9306568334227097,0.012474339866045403
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (82)_121.png,IoU,IoUBCE,0.9632792553085554,0.9716980388447471,0.008418783536191743
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (82)_181.png,IoU,IoUBCE,0.9512379834259148,0.9575074871702259,0.006269503744311122
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (82)_241.png,IoU,IoUBCE,0.9376814409612217,0.964732997527927,0.027051556566705215
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (82)_301.png,IoU,IoUBCE,0.8122012357247159,0.8344629424567567,0.022261706732040754
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (82)_61.png,IoU,IoUBCE,0.8449245717207875,0.888119425366956,0.043194853646168485
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (87)_1.png,IoU,IoUBCE,0.9648311105076124,0.9753849812711815,0.010553870763569062
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (87)_61.png,IoU,IoUBCE,0.8619608583537455,0.9065617776076632,0.04460091925391774
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (90)_1.png,IoU,IoUBCE,0.897475059592125,0.9518924787540713,0.05441741916194631
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (93)_1.png,IoU,IoUBCE,0.9358566010723105,0.9520817025395469,0.016225101467236436
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (93)_121.png,IoU,IoUBCE,0.9365079057922918,0.9502554700009099,0.013747564208618113
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (93)_181.png,IoU,IoUBCE,0.9331965479626895,0.9664165518835666,0.033220003920877095
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (93)_241.png,IoU,IoUBCE,0.9513016891158889,0.947374668618684,-0.003927020497204836
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (93)_301.png,IoU,IoUBCE,0.8689559150687833,0.9301528353092415,0.0611969202404582
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (93)_61.png,IoU,IoUBCE,0.9163589419293112,0.920727100728546,0.0043681587992348
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (94)_1.png,IoU,IoUBCE,0.9554151749853724,0.9512756842633926,-0.004139490721979833
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (94)_181.png,IoU,IoUBCE,0.9381336823266124,0.9599651538330783,0.021831471506465916
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (94)_241.png,IoU,IoUBCE,0.9080152822088305,0.9412460509881714,0.033230768779340836
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (94)_61.png,IoU,IoUBCE,0.9401416523740547,0.9697837307331125,0.029642078359057855
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (98)_1.png,IoU,IoUBCE,0.9268717116212255,0.9067627687044185,-0.020108942916806982
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 3 Video (98)_61.png,IoU,IoUBCE,0.9406901430245154,0.9500454580307363,0.009355315006220888
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 4 Video (111)_181.png,IoU,IoUBCE,0.8382132167574662,0.7326984830029897,-0.10551473375447651
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 4 Video (147)_1.png,IoU,IoUBCE,0.8513011593549382,0.9134414430524045,0.06214028369746627
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 4 Video (16)_1.png,IoU,IoUBCE,0.9239826132617638,0.9239139646434685,-6.864861829525282e-05
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 4 Video (162)_1.png,IoU,IoUBCE,0.9302341724669139,0.934608300932041,0.004374128465127081
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 4 Video (165)_121.png,IoU,IoUBCE,0.3567469056116638,0.7190423775454046,0.3622954719337408
+blueberry,datasets_split_260929_v8loss/blueberry/test/images/Camera 4 Video (36)_61.png,IoU,IoUBCE,0.9382466811176896,0.9361314757801945,-0.0021152053374950963
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t1-02.png,IoU,IoUFocal,0.8760852652870702,0.8766203062073014,0.0005350409202311557
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t1-03.png,IoU,IoUFocal,0.4961531943738349,0.8131114011598961,0.3169582067860612
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t1-11.png,IoU,IoUFocal,0.7530674039957023,0.7237909821350206,-0.02927642186068169
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t1-14.png,IoU,IoUFocal,0.8412319402695627,0.8550744674165777,0.013842527147014949
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t1-18.png,IoU,IoUFocal,0.9267939365719903,0.9085554464798384,-0.018238490092151838
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-11.png,IoU,IoUFocal,0.9039137722855917,0.9112398566467977,0.0073260843612060755
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-17.png,IoU,IoUFocal,0.8641708143980379,0.8554701656893812,-0.008700648708656722
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-20.png,IoU,IoUFocal,0.880324178298064,0.8770453658742955,-0.0032788124237684846
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-of11-02.png,IoU,IoUFocal,0.9370212079670994,0.9684161103720602,0.03139490240496079
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-of12-05.png,IoU,IoUFocal,0.9586649276130559,0.9686377479306575,0.009972820317601605
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-of13-01.png,IoU,IoUFocal,0.8740438256957638,0.9458613312616316,0.07181750556586786
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-of14-01.png,IoU,IoUFocal,0.9243938903192632,0.9562084834350207,0.03181459311575752
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-of17-01.png,IoU,IoUFocal,0.9387277589221433,0.956765357172148,0.018037598250004616
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t2-of18-05.png,IoU,IoUFocal,0.9831232536479354,0.9731633380884451,-0.009959915559490273
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-03.png,IoU,IoUFocal,0.7445520739375401,0.7311130587204206,-0.013439015217119432
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-05.png,IoU,IoUFocal,0.828656639835808,0.822164285346735,-0.006492354489072927
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-15.png,IoU,IoUFocal,0.7731185859557831,0.7705700391017932,-0.0025485468539898637
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-16.png,IoU,IoUFocal,0.8510777970648572,0.8401219399109793,-0.010955857153877924
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-17.png,IoU,IoUFocal,0.9056762452883719,0.9063799193523179,0.0007036740639460026
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-18.png,IoU,IoUFocal,0.8175728344538634,0.8287371315536448,0.011164297099781395
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-19.png,IoU,IoUFocal,0.8751947610272309,0.9132957848972121,0.038101023869981154
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t3-20.png,IoU,IoUFocal,0.8619163622885853,0.9025985181837458,0.040682155895160554
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t4-01.png,IoU,IoUFocal,0.8480400389640925,0.8880605039607155,0.04002046499662293
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t4-15.png,IoU,IoUFocal,0.888753159819802,0.8767419439656432,-0.012011215854158763
+peach,datasets_split_260929_v8loss/peach/test/images/210629-t4-16.png,IoU,IoUFocal,0.8728094334618601,0.9177706739613319,0.04496124049947181
+grape,5fold_sweep/data/fold1/grape/test/images/0.png,IoU,IoUBCE,0.8654151709527452,0.9187309172972256,0.05331574634448033
+grape,5fold_sweep/data/fold1/grape/test/images/1009.png,IoU,IoUBCE,0.8626755375216766,0.943834652594547,0.08115911507287044
+grape,5fold_sweep/data/fold1/grape/test/images/1020.png,IoU,IoUBCE,0.9732388311857088,0.9869096477309868,0.01367081654527802
+grape,5fold_sweep/data/fold1/grape/test/images/1021.png,IoU,IoUBCE,0.9451682162183168,0.9736918284587465,0.028523612240429652
+grape,5fold_sweep/data/fold1/grape/test/images/1026.png,IoU,IoUBCE,0.9176671843343766,0.9307152853693978,0.013048101035021298
+grape,5fold_sweep/data/fold1/grape/test/images/1027.png,IoU,IoUBCE,0.8439282636352444,0.8301113203499321,-0.013816943285312355
+grape,5fold_sweep/data/fold1/grape/test/images/1034.png,IoU,IoUBCE,0.9497614642341099,0.9807888722218472,0.031027407987737288
+grape,5fold_sweep/data/fold1/grape/test/images/1052.png,IoU,IoUBCE,0.7829687210298325,0.8413670992241922,0.05839837819435967
+grape,5fold_sweep/data/fold1/grape/test/images/1054.png,IoU,IoUBCE,0.8790727987480126,0.958176758996656,0.07910396024864341
+grape,5fold_sweep/data/fold1/grape/test/images/106.png,IoU,IoUBCE,0.9528406981062013,0.9636622965702055,0.010821598464004212
+grape,5fold_sweep/data/fold1/grape/test/images/1062.png,IoU,IoUBCE,0.8754242614707731,0.8660999643043922,-0.009324297166380946
+grape,5fold_sweep/data/fold1/grape/test/images/1063.png,IoU,IoUBCE,0.9290134826493774,0.959500589954774,0.03048710730539661
+grape,5fold_sweep/data/fold1/grape/test/images/1066.png,IoU,IoUBCE,0.8800791222497223,0.9144734343549429,0.03439431210522059
+grape,5fold_sweep/data/fold1/grape/test/images/1077.png,IoU,IoUBCE,0.8945866000402056,0.9594337648095795,0.06484716476937391
+grape,5fold_sweep/data/fold1/grape/test/images/1102.png,IoU,IoUBCE,0.9543516614317816,0.9745762526781093,0.020224591246327694
+grape,5fold_sweep/data/fold1/grape/test/images/1123.png,IoU,IoUBCE,0.9026378331663819,0.9355980407149151,0.03296020754853324
+grape,5fold_sweep/data/fold1/grape/test/images/115.png,IoU,IoUBCE,0.937856003174577,0.9470760445376554,0.009220041363078413
+grape,5fold_sweep/data/fold1/grape/test/images/1156.png,IoU,IoUBCE,0.8788611918278467,0.9504244325960427,0.07156324076819598
+grape,5fold_sweep/data/fold1/grape/test/images/1157.png,IoU,IoUBCE,0.8177977861151406,0.9386988605315532,0.12090107441641251
+grape,5fold_sweep/data/fold1/grape/test/images/1177.png,IoU,IoUBCE,0.801529359740738,0.9104326658359173,0.10890330609517929
+grape,5fold_sweep/data/fold1/grape/test/images/1228.png,IoU,IoUBCE,0.9339514435267104,0.9604031127565508,0.026451669229840324
+grape,5fold_sweep/data/fold1/grape/test/images/1230.png,IoU,IoUBCE,0.9350845351704039,0.9506092771779338,0.015524742007529846
+grape,5fold_sweep/data/fold1/grape/test/images/1235.png,IoU,IoUBCE,0.9315939055622108,0.9536155300538122,0.022021624491601388
+grape,5fold_sweep/data/fold1/grape/test/images/124.png,IoU,IoUBCE,0.9117924457120437,0.9487585032497348,0.03696605753769111
+grape,5fold_sweep/data/fold1/grape/test/images/125.png,IoU,IoUBCE,0.8558690781569633,0.9128304137071872,0.05696133555022387
+grape,5fold_sweep/data/fold1/grape/test/images/1266.png,IoU,IoUBCE,0.8542269995356475,0.9348987294558868,0.0806717299202393
+grape,5fold_sweep/data/fold1/grape/test/images/1274.png,IoU,IoUBCE,0.7396320093457944,0.9331872946330778,0.19355528528728339
+grape,5fold_sweep/data/fold1/grape/test/images/1276.png,IoU,IoUBCE,0.8887422645304444,0.9331567266089593,0.04441446207851496
+grape,5fold_sweep/data/fold1/grape/test/images/1280.png,IoU,IoUBCE,0.9137531491336984,0.9591089249253668,0.045355775791668385
+grape,5fold_sweep/data/fold1/grape/test/images/129.png,IoU,IoUBCE,0.9569727461683405,0.9725020876093556,0.015529341441015143
+grape,5fold_sweep/data/fold1/grape/test/images/1303.png,IoU,IoUBCE,0.8795478595478595,0.9574807511785255,0.07793289163066597
+grape,5fold_sweep/data/fold1/grape/test/images/1321.png,IoU,IoUBCE,0.9808492884045006,0.9926660818321995,0.011816793427698924
+grape,5fold_sweep/data/fold1/grape/test/images/1324.png,IoU,IoUBCE,0.9424592967888283,0.982385104218679,0.039925807429850635
+grape,5fold_sweep/data/fold1/grape/test/images/1333.png,IoU,IoUBCE,0.9443919753406744,0.9563666455927177,0.01197467025204324
+grape,5fold_sweep/data/fold1/grape/test/images/1334.png,IoU,IoUBCE,0.9664027020736466,0.9828724554861413,0.01646975341249468
+grape,5fold_sweep/data/fold1/grape/test/images/1338.png,IoU,IoUBCE,0.9356444669761815,0.9748885576558624,0.03924409067968082
+grape,5fold_sweep/data/fold1/grape/test/images/1345.png,IoU,IoUBCE,0.9390254982628037,0.956518652544344,0.017493154281540302
+grape,5fold_sweep/data/fold1/grape/test/images/1349.png,IoU,IoUBCE,0.8756641561415435,0.9227416224983347,0.04707746635679122
+grape,5fold_sweep/data/fold1/grape/test/images/1350.png,IoU,IoUBCE,0.9136099651436694,0.9318294493446819,0.018219484201012492
+grape,5fold_sweep/data/fold1/grape/test/images/1351.png,IoU,IoUBCE,0.7698063333056968,0.797713665964441,0.027907332658744233
+grape,5fold_sweep/data/fold1/grape/test/images/1352.png,IoU,IoUBCE,0.9148445330955871,0.923912266184478,0.009067733088890861
+grape,5fold_sweep/data/fold1/grape/test/images/1363.png,IoU,IoUBCE,0.9198398515871111,0.9357759882413756,0.01593613665426452
+grape,5fold_sweep/data/fold1/grape/test/images/137.png,IoU,IoUBCE,0.9509538016454209,0.9645909583560461,0.013637156710625264
+grape,5fold_sweep/data/fold1/grape/test/images/1370.png,IoU,IoUBCE,0.9477220453438177,0.954877694497705,0.0071556491538873335
+grape,5fold_sweep/data/fold1/grape/test/images/1373.png,IoU,IoUBCE,0.7587199884813361,0.7782567751386419,0.019536786657305738
+grape,5fold_sweep/data/fold1/grape/test/images/1376.png,IoU,IoUBCE,0.8609461571245915,0.9432591146438587,0.08231295751926715
+grape,5fold_sweep/data/fold1/grape/test/images/1378.png,IoU,IoUBCE,0.9056272088024192,0.936164794431397,0.030537585628977792
+grape,5fold_sweep/data/fold1/grape/test/images/1381.png,IoU,IoUBCE,0.8923957464768434,0.8731586671739957,-0.01923707930284768
+grape,5fold_sweep/data/fold1/grape/test/images/1387.png,IoU,IoUBCE,0.8650161265954163,0.89954558573797,0.03452945914255379
+grape,5fold_sweep/data/fold1/grape/test/images/1389.png,IoU,IoUBCE,0.8698480905404588,0.9206546446431277,0.05080655410266899
+grape,5fold_sweep/data/fold1/grape/test/images/1396.png,IoU,IoUBCE,0.8952395157481293,0.930004458314757,0.034764942566627655
+grape,5fold_sweep/data/fold1/grape/test/images/1399.png,IoU,IoUBCE,0.917735767401409,0.9784587628642429,0.060722995462833884
+grape,5fold_sweep/data/fold1/grape/test/images/1401.png,IoU,IoUBCE,0.956233392577472,0.9737917244710548,0.0175583318935828
+grape,5fold_sweep/data/fold1/grape/test/images/1404.png,IoU,IoUBCE,0.8905108503369209,0.8950277461219507,0.004516895785029784
+grape,5fold_sweep/data/fold1/grape/test/images/1414.png,IoU,IoUBCE,0.9249868947866406,0.974034182953732,0.04904728816709136
+grape,5fold_sweep/data/fold1/grape/test/images/1419.png,IoU,IoUBCE,0.8860104830405463,0.8853382482737138,-0.0006722347668325357
+grape,5fold_sweep/data/fold1/grape/test/images/1422.png,IoU,IoUBCE,0.8089952924715117,0.8817652691845342,0.07276997671302254
+grape,5fold_sweep/data/fold1/grape/test/images/1429.png,IoU,IoUBCE,0.789276314630212,0.8058399109475513,0.01656359631733928
+grape,5fold_sweep/data/fold1/grape/test/images/143.png,IoU,IoUBCE,0.9239871278183276,0.9597632427319608,0.035776114913633195
+grape,5fold_sweep/data/fold1/grape/test/images/1432.png,IoU,IoUBCE,0.9035234451463653,0.936263538717361,0.03274009357099572
+grape,5fold_sweep/data/fold1/grape/test/images/1439.png,IoU,IoUBCE,0.5684220067071513,0.7527177217344779,0.18429571502732667
+grape,5fold_sweep/data/fold1/grape/test/images/1451.png,IoU,IoUBCE,0.8606264944179726,0.9038596440215317,0.04323314960355917
+grape,5fold_sweep/data/fold1/grape/test/images/1455.png,IoU,IoUBCE,0.8831198522006166,0.9645013231166125,0.0813814709159959
+grape,5fold_sweep/data/fold1/grape/test/images/1459.png,IoU,IoUBCE,0.8028109248683145,0.8128341955027538,0.010023270634439307
+grape,5fold_sweep/data/fold1/grape/test/images/1461.png,IoU,IoUBCE,0.8925355491429963,0.9098247924919369,0.017289243348940664
+grape,5fold_sweep/data/fold1/grape/test/images/1464.png,IoU,IoUBCE,0.9083560519056768,0.8956656834133162,-0.012690368492360604
+grape,5fold_sweep/data/fold1/grape/test/images/1466.png,IoU,IoUBCE,0.9511831962006584,0.9697862194228378,0.018603023222179438
+grape,5fold_sweep/data/fold1/grape/test/images/1468.png,IoU,IoUBCE,0.9272461041875976,0.9452146592257328,0.017968555038135214
+grape,5fold_sweep/data/fold1/grape/test/images/1473.png,IoU,IoUBCE,0.9589265538651639,0.9852180503391049,0.026291496473941023
+grape,5fold_sweep/data/fold1/grape/test/images/1475.png,IoU,IoUBCE,0.9080797493337496,0.9269283636303416,0.018848614296592014
+grape,5fold_sweep/data/fold1/grape/test/images/1477.png,IoU,IoUBCE,0.917710746403132,0.9382250671724356,0.020514320769303596
+grape,5fold_sweep/data/fold1/grape/test/images/1480.png,IoU,IoUBCE,0.9319699311908831,0.9626056433594903,0.030635712168607165
+grape,5fold_sweep/data/fold1/grape/test/images/1485.png,IoU,IoUBCE,0.9522975336521431,0.9606971179600728,0.008399584307929753
+grape,5fold_sweep/data/fold1/grape/test/images/15.png,IoU,IoUBCE,0.9032247855318829,0.9255457994755153,0.022321013943632395
+grape,5fold_sweep/data/fold1/grape/test/images/1503.png,IoU,IoUBCE,0.8780619726435731,0.8876470301903561,0.00958505754678296
+grape,5fold_sweep/data/fold1/grape/test/images/1504.png,IoU,IoUBCE,0.962648672868671,0.9746796262991141,0.012030953430443136
+grape,5fold_sweep/data/fold1/grape/test/images/1510.png,IoU,IoUBCE,0.8367806991499797,0.9075052048951404,0.07072450574516076
+grape,5fold_sweep/data/fold1/grape/test/images/1513.png,IoU,IoUBCE,0.8676098920565936,0.9534582641331781,0.08584837207658458
+grape,5fold_sweep/data/fold1/grape/test/images/1520.png,IoU,IoUBCE,0.7939120185655615,0.8081249790122121,0.014212960446650658
+grape,5fold_sweep/data/fold1/grape/test/images/1525.png,IoU,IoUBCE,0.891467975213623,0.9420086733832799,0.050540698169656895
+grape,5fold_sweep/data/fold1/grape/test/images/154.png,IoU,IoUBCE,0.859118014811965,0.8724098465597175,0.013291831747752503
+grape,5fold_sweep/data/fold1/grape/test/images/1540.png,IoU,IoUBCE,0.9565932548890599,0.9773781239661965,0.020784869077136614
+grape,5fold_sweep/data/fold1/grape/test/images/1542.png,IoU,IoUBCE,0.9140758712783765,0.9344752227732752,0.020399351494898688
+grape,5fold_sweep/data/fold1/grape/test/images/1548.png,IoU,IoUBCE,0.9328308796698667,0.9606481481481481,0.027817268478281476
+grape,5fold_sweep/data/fold1/grape/test/images/1549.png,IoU,IoUBCE,0.9283419837800642,0.9537459510292222,0.025403967249158055
+grape,5fold_sweep/data/fold1/grape/test/images/1550.png,IoU,IoUBCE,0.8292696463954089,0.8606966052707483,0.03142695887533942
+grape,5fold_sweep/data/fold1/grape/test/images/1556.png,IoU,IoUBCE,0.7782107955159986,0.7922851605891058,0.01407436507310722
+grape,5fold_sweep/data/fold1/grape/test/images/1570.png,IoU,IoUBCE,0.7652630647112633,0.7322866617039995,-0.03297640300726379
+grape,5fold_sweep/data/fold1/grape/test/images/1573.png,IoU,IoUBCE,0.8824837752339953,0.927944620293883,0.04546084505988768
+grape,5fold_sweep/data/fold1/grape/test/images/1578.png,IoU,IoUBCE,0.9458945801871257,0.9611113454814366,0.01521676529431093
+grape,5fold_sweep/data/fold1/grape/test/images/1584.png,IoU,IoUBCE,0.9089563780443749,0.9268918682893182,0.017935490244943342
+grape,5fold_sweep/data/fold1/grape/test/images/1585.png,IoU,IoUBCE,0.8293417250404709,0.8976334946277853,0.06829176958731442
+grape,5fold_sweep/data/fold1/grape/test/images/1589.png,IoU,IoUBCE,0.895922713664002,0.9177526300476242,0.021829916383622194
+grape,5fold_sweep/data/fold1/grape/test/images/1590.png,IoU,IoUBCE,0.8551621440682738,0.9022208785256289,0.04705873445735509
+grape,5fold_sweep/data/fold1/grape/test/images/1595.png,IoU,IoUBCE,0.8893691982351676,0.9191403539299813,0.0297711556948137
+grape,5fold_sweep/data/fold1/grape/test/images/16.png,IoU,IoUBCE,0.9383507860840118,0.9577751261697045,0.019424340085692715
+grape,5fold_sweep/data/fold1/grape/test/images/1601.png,IoU,IoUBCE,0.9243572209584817,0.945497194616663,0.02113997365818132
+grape,5fold_sweep/data/fold1/grape/test/images/161.png,IoU,IoUBCE,0.9110867959408588,0.9585293689673571,0.047442573026498236
+grape,5fold_sweep/data/fold1/grape/test/images/1623.png,IoU,IoUBCE,0.9208896652178883,0.9378730235265754,0.016983358308687135
+grape,5fold_sweep/data/fold1/grape/test/images/1627.png,IoU,IoUBCE,0.9112337204080323,0.9223924760034766,0.011158755595444325
+grape,5fold_sweep/data/fold1/grape/test/images/1631.png,IoU,IoUBCE,0.9631171921475312,0.9781441469748358,0.01502695482730454
+grape,5fold_sweep/data/fold1/grape/test/images/1633.png,IoU,IoUBCE,0.9249310248816666,0.940940301296697,0.01600927641503047
+grape,5fold_sweep/data/fold1/grape/test/images/1638.png,IoU,IoUBCE,0.9208432610179883,0.9454686973275633,0.024625436309575033
+grape,5fold_sweep/data/fold1/grape/test/images/1640.png,IoU,IoUBCE,0.9246460908690803,0.9657988163256108,0.04115272545653048
+grape,5fold_sweep/data/fold1/grape/test/images/1646.png,IoU,IoUBCE,0.9225247698876088,0.9434798053737513,0.020955035486142526
+grape,5fold_sweep/data/fold1/grape/test/images/1648.png,IoU,IoUBCE,0.8798734948126462,0.895405102733322,0.01553160792067576
+grape,5fold_sweep/data/fold1/grape/test/images/1669.png,IoU,IoUBCE,0.9363480591375409,0.9606856973444581,0.024337638206917145
+grape,5fold_sweep/data/fold1/grape/test/images/168.png,IoU,IoUBCE,0.9344340845800873,0.9375786452515941,0.003144560671506813
+grape,5fold_sweep/data/fold1/grape/test/images/1681.png,IoU,IoUBCE,0.8633506240212444,0.9113332437532498,0.04798261973200535
+grape,5fold_sweep/data/fold1/grape/test/images/1687.png,IoU,IoUBCE,0.8537515226467552,0.8991712651263345,0.04541974247957925
+grape,5fold_sweep/data/fold1/grape/test/images/1695.png,IoU,IoUBCE,0.8956698269186497,0.9076767955685531,0.01200696864990336
+grape,5fold_sweep/data/fold1/grape/test/images/1697.png,IoU,IoUBCE,0.940380617139093,0.9530738140821102,0.012693196943017182
+grape,5fold_sweep/data/fold1/grape/test/images/1699.png,IoU,IoUBCE,0.9099227788306509,0.9412969837116372,0.0313742048809863
+grape,5fold_sweep/data/fold1/grape/test/images/1706.png,IoU,IoUBCE,0.9535828339920018,0.9592448735917236,0.00566203959972178
+grape,5fold_sweep/data/fold1/grape/test/images/1712.png,IoU,IoUBCE,0.8865002449173919,0.9005007426645202,0.014000497747128304
+grape,5fold_sweep/data/fold1/grape/test/images/1713.png,IoU,IoUBCE,0.9450206334614404,0.9616691335443216,0.016648500082881212
+grape,5fold_sweep/data/fold1/grape/test/images/172.png,IoU,IoUBCE,0.956889066638845,0.9674136562996284,0.010524589660783401
+grape,5fold_sweep/data/fold1/grape/test/images/1730.png,IoU,IoUBCE,0.9097782599850817,0.9299301993104028,0.02015193932532111
+grape,5fold_sweep/data/fold1/grape/test/images/1735.png,IoU,IoUBCE,0.8959176069831808,0.9405332389926994,0.04461563200951857
+grape,5fold_sweep/data/fold1/grape/test/images/1738.png,IoU,IoUBCE,0.9136881658001343,0.9364519368905501,0.02276377109041572
+grape,5fold_sweep/data/fold1/grape/test/images/1751.png,IoU,IoUBCE,0.8231657560970338,0.8300317502382542,0.006865994141220355
+grape,5fold_sweep/data/fold1/grape/test/images/1755.png,IoU,IoUBCE,0.8888076911557699,0.9247131133389349,0.03590542218316506
+grape,5fold_sweep/data/fold1/grape/test/images/1757.png,IoU,IoUBCE,0.8962046383320699,0.9212219418398895,0.02501730350781961
+grape,5fold_sweep/data/fold1/grape/test/images/1759.png,IoU,IoUBCE,0.8642078361643616,0.9128122272802321,0.04860439111587056
+grape,5fold_sweep/data/fold1/grape/test/images/1770.png,IoU,IoUBCE,0.9802854960935206,0.9907834634287366,0.010497967335216019
+grape,5fold_sweep/data/fold1/grape/test/images/1780.png,IoU,IoUBCE,0.8280179289081366,0.8533640466386039,0.025346117730467244
+grape,5fold_sweep/data/fold1/grape/test/images/179.png,IoU,IoUBCE,0.9411553705835053,0.9579359807784074,0.016780610194902068
+grape,5fold_sweep/data/fold1/grape/test/images/1793.png,IoU,IoUBCE,0.8960164835164836,0.8722930057429734,-0.023723477773510138
+grape,5fold_sweep/data/fold1/grape/test/images/1797.png,IoU,IoUBCE,0.8654765868571601,0.9048448831966519,0.03936829633949179
+grape,5fold_sweep/data/fold1/grape/test/images/1800.png,IoU,IoUBCE,0.9473650545142754,0.9617633100518378,0.014398255537562354
+grape,5fold_sweep/data/fold1/grape/test/images/1805.png,IoU,IoUBCE,0.7760748439420789,0.8865187477549668,0.11044390381288782
+grape,5fold_sweep/data/fold1/grape/test/images/1807.png,IoU,IoUBCE,0.8854569664181843,0.9092468447254771,0.023789878307292844
+grape,5fold_sweep/data/fold1/grape/test/images/1809.png,IoU,IoUBCE,0.8850639694224931,0.9149707958026216,0.029906826380128537
+grape,5fold_sweep/data/fold1/grape/test/images/1815.png,IoU,IoUBCE,0.8496533262921164,0.8850447914487324,0.03539146515661595
+grape,5fold_sweep/data/fold1/grape/test/images/1818.png,IoU,IoUBCE,0.8927950013890446,0.9253894099143706,0.032594408525326024
+grape,5fold_sweep/data/fold1/grape/test/images/1822.png,IoU,IoUBCE,0.8671343283582089,0.9209795580763322,0.05384522971812333
+grape,5fold_sweep/data/fold1/grape/test/images/1824.png,IoU,IoUBCE,0.8626482402143953,0.8987772579886636,0.036129017774268246
+grape,5fold_sweep/data/fold1/grape/test/images/1825.png,IoU,IoUBCE,0.8737619871089451,0.9462501413973832,0.07248815428843802
+grape,5fold_sweep/data/fold1/grape/test/images/1827.png,IoU,IoUBCE,0.8937924478285908,0.9362966653617566,0.0425042175331658
+grape,5fold_sweep/data/fold1/grape/test/images/1830.png,IoU,IoUBCE,0.8879734836435815,0.8970899429308095,0.00911645928722793
+grape,5fold_sweep/data/fold1/grape/test/images/1831.png,IoU,IoUBCE,0.927152453510281,0.9644796402798269,0.03732718676954594
+grape,5fold_sweep/data/fold1/grape/test/images/1833.png,IoU,IoUBCE,0.9235156521203116,0.9475144865950706,0.023998834474759034
+grape,5fold_sweep/data/fold1/grape/test/images/1839.png,IoU,IoUBCE,0.9330058098730466,0.9571209768655946,0.02411516699254801
+grape,5fold_sweep/data/fold1/grape/test/images/1848.png,IoU,IoUBCE,0.9695912186233657,0.9833033837352045,0.013712165111838814
+grape,5fold_sweep/data/fold1/grape/test/images/1856.png,IoU,IoUBCE,0.8552852426360735,0.8715606591603907,0.016275416524317188
+grape,5fold_sweep/data/fold1/grape/test/images/1857.png,IoU,IoUBCE,0.91199464888259,0.9309470444585689,0.018952395575978942
+grape,5fold_sweep/data/fold1/grape/test/images/186.png,IoU,IoUBCE,0.9232851161101043,0.9348372537180492,0.011552137607944823
+grape,5fold_sweep/data/fold1/grape/test/images/1862.png,IoU,IoUBCE,0.9546909287889759,0.9748782945626411,0.0201873657736652
+grape,5fold_sweep/data/fold1/grape/test/images/1872.png,IoU,IoUBCE,0.8513717850915432,0.894107893885474,0.04273610879393075
+grape,5fold_sweep/data/fold1/grape/test/images/188.png,IoU,IoUBCE,0.948671560460919,0.963348235634781,0.014676675173861953
+grape,5fold_sweep/data/fold1/grape/test/images/1891.png,IoU,IoUBCE,0.9432384682038644,0.9592708806990689,0.016032412495204484
+grape,5fold_sweep/data/fold1/grape/test/images/1894.png,IoU,IoUBCE,0.947416543459653,0.9629654794201435,0.015548935960490562
+grape,5fold_sweep/data/fold1/grape/test/images/1895.png,IoU,IoUBCE,0.8864051353005622,0.9342766190047341,0.047871483704171935
+grape,5fold_sweep/data/fold1/grape/test/images/1935.png,IoU,IoUBCE,0.9661380067375752,0.9758252140098083,0.009687207272233045
+grape,5fold_sweep/data/fold1/grape/test/images/1942.png,IoU,IoUBCE,0.9214119961930427,0.951139324766412,0.02972732857336935
+grape,5fold_sweep/data/fold1/grape/test/images/1949.png,IoU,IoUBCE,0.9053048789124721,0.9318916007441369,0.026586721831664772
+grape,5fold_sweep/data/fold1/grape/test/images/1951.png,IoU,IoUBCE,0.9217232230733022,0.9354180651115959,0.013694842038293631
+grape,5fold_sweep/data/fold1/grape/test/images/196.png,IoU,IoUBCE,0.918991954219755,0.9286425698760701,0.009650615656315087
+grape,5fold_sweep/data/fold1/grape/test/images/197.png,IoU,IoUBCE,0.9131629174435411,0.9581282059221187,0.044965288478577614
+grape,5fold_sweep/data/fold1/grape/test/images/198.png,IoU,IoUBCE,0.9550266029077715,0.9606019559026437,0.005575352994872218
+grape,5fold_sweep/data/fold1/grape/test/images/199.png,IoU,IoUBCE,0.9355965378011404,0.943296923866872,0.007700386065731646
+grape,5fold_sweep/data/fold1/grape/test/images/1990.png,IoU,IoUBCE,0.8779717674201248,0.8725029304707261,-0.005468836949398703
+grape,5fold_sweep/data/fold1/grape/test/images/2.png,IoU,IoUBCE,0.9716815024943755,0.9725133064640187,0.0008318039696432189
+grape,5fold_sweep/data/fold1/grape/test/images/2005.png,IoU,IoUBCE,0.9419646673868944,0.9606775057759426,0.018712838389048136
+grape,5fold_sweep/data/fold1/grape/test/images/2032.png,IoU,IoUBCE,0.9486730351863562,0.9672795474894235,0.018606512303067313
+grape,5fold_sweep/data/fold1/grape/test/images/2060.png,IoU,IoUBCE,0.9285340674466621,0.9343228713186008,0.005788803871938697
+grape,5fold_sweep/data/fold1/grape/test/images/2066.png,IoU,IoUBCE,0.9517728941743848,0.9680506183041498,0.016277724129765025
+grape,5fold_sweep/data/fold1/grape/test/images/2071.png,IoU,IoUBCE,0.9366213919617594,0.9561183484212851,0.01949695645952565
+grape,5fold_sweep/data/fold1/grape/test/images/2076.png,IoU,IoUBCE,0.898663625482571,0.9325119502520813,0.033848324769510385
+grape,5fold_sweep/data/fold1/grape/test/images/2109.png,IoU,IoUBCE,0.944843307829368,0.9552944882850014,0.010451180455633424
+grape,5fold_sweep/data/fold1/grape/test/images/2124.png,IoU,IoUBCE,0.8876631448104413,0.8843811772821948,-0.003281967528246499
+grape,5fold_sweep/data/fold1/grape/test/images/2143.png,IoU,IoUBCE,0.8648385161483851,0.9448788770117417,0.08004036086335653
+grape,5fold_sweep/data/fold1/grape/test/images/2145.png,IoU,IoUBCE,0.8333597240676612,0.8623686978117358,0.029008973744074518
+grape,5fold_sweep/data/fold1/grape/test/images/2159.png,IoU,IoUBCE,0.9059498617439948,0.930049438989223,0.024099577245228154
+grape,5fold_sweep/data/fold1/grape/test/images/216.png,IoU,IoUBCE,0.9285786761970259,0.9570507569011576,0.028472080704131653
+grape,5fold_sweep/data/fold1/grape/test/images/217.png,IoU,IoUBCE,0.9323302332927633,0.9366653574234093,0.004335124130645962
+grape,5fold_sweep/data/fold1/grape/test/images/2184.png,IoU,IoUBCE,0.9144808620663887,0.9355486436473877,0.02106778158099898
+grape,5fold_sweep/data/fold1/grape/test/images/219.png,IoU,IoUBCE,0.9566511557807879,0.960962639032338,0.004311483251550174
+grape,5fold_sweep/data/fold1/grape/test/images/2224.png,IoU,IoUBCE,0.8643185109857939,0.9023214512241532,0.03800294023835926
+grape,5fold_sweep/data/fold1/grape/test/images/2229.png,IoU,IoUBCE,0.8487894557369272,0.9105083722076085,0.061718916470681284
+grape,5fold_sweep/data/fold1/grape/test/images/2232.png,IoU,IoUBCE,0.5083257256868569,0.730441558830802,0.22211583314394512
+grape,5fold_sweep/data/fold1/grape/test/images/2233.png,IoU,IoUBCE,0.7020178916336282,0.8342194856935893,0.13220159405996113
+grape,5fold_sweep/data/fold1/grape/test/images/224.png,IoU,IoUBCE,0.9427066740608764,0.9430762770952992,0.0003696030344227941
+grape,5fold_sweep/data/fold1/grape/test/images/2248.png,IoU,IoUBCE,0.7464012726496722,0.6193460291141402,-0.127055243535532
+grape,5fold_sweep/data/fold1/grape/test/images/2252.png,IoU,IoUBCE,0.9477371724938505,0.9681059613909967,0.020368788897146217
+grape,5fold_sweep/data/fold1/grape/test/images/2255.png,IoU,IoUBCE,0.7154864366645064,0.7969257729087365,0.08143933624423005
+grape,5fold_sweep/data/fold1/grape/test/images/2260.png,IoU,IoUBCE,0.7157718136272083,0.750267113386611,0.03449529975940269
+grape,5fold_sweep/data/fold1/grape/test/images/2269.png,IoU,IoUBCE,0.8373038255471229,0.866363683300529,0.029059857753406138
+grape,5fold_sweep/data/fold1/grape/test/images/2272.png,IoU,IoUBCE,0.8417214746691487,0.8584337772478341,0.01671230257868539
+grape,5fold_sweep/data/fold1/grape/test/images/2277.png,IoU,IoUBCE,0.7806587445619813,0.7718216136669013,-0.008837130895079981
+grape,5fold_sweep/data/fold1/grape/test/images/2292.png,IoU,IoUBCE,0.9370776217657597,0.9549290150967695,0.017851393331009824
+grape,5fold_sweep/data/fold1/grape/test/images/2298.png,IoU,IoUBCE,0.9246404076033705,0.9562617520993191,0.031621344495948556
+grape,5fold_sweep/data/fold1/grape/test/images/2301.png,IoU,IoUBCE,0.8824461541669273,0.9299564920662003,0.04751033789927306
+grape,5fold_sweep/data/fold1/grape/test/images/2310.png,IoU,IoUBCE,0.8782727748207858,0.9022602546793197,0.02398747985853389
+grape,5fold_sweep/data/fold1/grape/test/images/2338.png,IoU,IoUBCE,0.8446044151431982,0.8865570536683596,0.0419526385251614
+grape,5fold_sweep/data/fold1/grape/test/images/234.png,IoU,IoUBCE,0.907380073800738,0.8903595429462956,-0.01702053085444244
+grape,5fold_sweep/data/fold1/grape/test/images/2349.png,IoU,IoUBCE,0.9149223654937042,0.9560184382077181,0.04109607271401394
+grape,5fold_sweep/data/fold1/grape/test/images/2355.png,IoU,IoUBCE,0.9294102124290804,0.9363939725874211,0.006983760158340679
+grape,5fold_sweep/data/fold1/grape/test/images/2357.png,IoU,IoUBCE,0.944998649345076,0.9639168690489006,0.018918219703824568
+grape,5fold_sweep/data/fold1/grape/test/images/2359.png,IoU,IoUBCE,0.9359732767282624,0.9633939522167602,0.027420675488497803
+grape,5fold_sweep/data/fold1/grape/test/images/238.png,IoU,IoUBCE,0.8867318976558544,0.9436673725373691,0.056935474881514736
+grape,5fold_sweep/data/fold1/grape/test/images/240.png,IoU,IoUBCE,0.9056292615888789,0.9314308804307938,0.025801618841914897
+grape,5fold_sweep/data/fold1/grape/test/images/2401.png,IoU,IoUBCE,0.9098213526617484,0.9563139062919854,0.04649255363023708
+grape,5fold_sweep/data/fold1/grape/test/images/2418.png,IoU,IoUBCE,0.9502516149479635,0.9687296534295472,0.018478038481583692
+grape,5fold_sweep/data/fold1/grape/test/images/2421.png,IoU,IoUBCE,0.9156307686167293,0.9597079563748497,0.04407718775812042
+grape,5fold_sweep/data/fold1/grape/test/images/2423.png,IoU,IoUBCE,0.951721093357205,0.9460213144990212,-0.005699778858183846
+grape,5fold_sweep/data/fold1/grape/test/images/2426.png,IoU,IoUBCE,0.9383663048926919,0.9405682539806218,0.002201949087929922
+grape,5fold_sweep/data/fold1/grape/test/images/2428.png,IoU,IoUBCE,0.8491728925803804,0.9451751690227412,0.09600227644236081
+grape,5fold_sweep/data/fold1/grape/test/images/2434.png,IoU,IoUBCE,0.9280456202089938,0.9489702329771117,0.020924612768117856
+grape,5fold_sweep/data/fold1/grape/test/images/2437.png,IoU,IoUBCE,0.8659020528916062,0.8454130236199922,-0.020489029271614
+grape,5fold_sweep/data/fold1/grape/test/images/2440.png,IoU,IoUBCE,0.8989359111717152,0.9152727001417593,0.01633678897004409
+grape,5fold_sweep/data/fold1/grape/test/images/2441.png,IoU,IoUBCE,0.8360771344503076,0.9458798795810216,0.10980274513071397
+grape,5fold_sweep/data/fold1/grape/test/images/2456.png,IoU,IoUBCE,0.8703135970044465,0.9045008280275026,0.0341872310230561
+grape,5fold_sweep/data/fold1/grape/test/images/2458.png,IoU,IoUBCE,0.90774708720477,0.9373587421342743,0.02961165492950424
+grape,5fold_sweep/data/fold1/grape/test/images/2459.png,IoU,IoUBCE,0.9623910035566039,0.9340573809213161,-0.028333622635287825
+grape,5fold_sweep/data/fold1/grape/test/images/2460.png,IoU,IoUBCE,0.9492488350212458,0.9590835963976316,0.009834761376385837
+grape,5fold_sweep/data/fold1/grape/test/images/2461.png,IoU,IoUBCE,0.899457066502312,0.8970725359757286,-0.002384530526583495
+grape,5fold_sweep/data/fold1/grape/test/images/2471.png,IoU,IoUBCE,0.8248452030068316,0.8642618209439227,0.03941661793709106
+grape,5fold_sweep/data/fold1/grape/test/images/2478.png,IoU,IoUBCE,0.9450022898624032,0.9626775874803644,0.01767529761796116
+grape,5fold_sweep/data/fold1/grape/test/images/2483.png,IoU,IoUBCE,0.9651322936292118,0.9750276243093923,0.009895330680180447
+grape,5fold_sweep/data/fold1/grape/test/images/2486.png,IoU,IoUBCE,0.7743475424097434,0.8032404749901418,0.02889293258039849
+grape,5fold_sweep/data/fold1/grape/test/images/2490.png,IoU,IoUBCE,0.9705618339586163,0.9877350716256026,0.017173237666986307
+grape,5fold_sweep/data/fold1/grape/test/images/2491.png,IoU,IoUBCE,0.9349554436265014,0.9710848751366832,0.036129431510181775
+grape,5fold_sweep/data/fold1/grape/test/images/2497.png,IoU,IoUBCE,0.9046920884342887,0.9217896092442229,0.017097520809934208
+grape,5fold_sweep/data/fold1/grape/test/images/25.png,IoU,IoUBCE,0.8410974799355634,0.94065152286092,0.09955404292535663
+grape,5fold_sweep/data/fold1/grape/test/images/266.png,IoU,IoUBCE,0.8994688231419321,0.9381928423678985,0.038724019225966355
+grape,5fold_sweep/data/fold1/grape/test/images/267.png,IoU,IoUBCE,0.8761627173438022,0.8900415323465218,0.013878815002719591
+grape,5fold_sweep/data/fold1/grape/test/images/285.png,IoU,IoUBCE,0.9433307857605533,0.9754162707102425,0.032085484949689214
+grape,5fold_sweep/data/fold1/grape/test/images/289.png,IoU,IoUBCE,0.9443346783544363,0.9750947475051973,0.030760069150761016
+grape,5fold_sweep/data/fold1/grape/test/images/292.png,IoU,IoUBCE,0.9335112029329472,0.9582294498665698,0.024718246933622567
+grape,5fold_sweep/data/fold1/grape/test/images/312.png,IoU,IoUBCE,0.9589749414507239,0.9736622051312096,0.014687263680485674
+grape,5fold_sweep/data/fold1/grape/test/images/314.png,IoU,IoUBCE,0.9496165795664745,0.9730287755898973,0.023412196023422815
+grape,5fold_sweep/data/fold1/grape/test/images/319.png,IoU,IoUBCE,0.9061834210848537,0.9211304933112713,0.014947072226417557
+grape,5fold_sweep/data/fold1/grape/test/images/326.png,IoU,IoUBCE,0.9611677251021513,0.9781393206119826,0.016971595509831294
+grape,5fold_sweep/data/fold1/grape/test/images/327.png,IoU,IoUBCE,0.9408548176944272,0.9647987747737959,0.023943957079368694
+grape,5fold_sweep/data/fold1/grape/test/images/332.png,IoU,IoUBCE,0.9260320152397138,0.9333008115659231,0.007268796326209359
+grape,5fold_sweep/data/fold1/grape/test/images/337.png,IoU,IoUBCE,0.9049749365503004,0.934316210569457,0.02934127401915665
+grape,5fold_sweep/data/fold1/grape/test/images/341.png,IoU,IoUBCE,0.9172589008819728,0.939982168763177,0.022723267881204157
+grape,5fold_sweep/data/fold1/grape/test/images/35.png,IoU,IoUBCE,0.9494752858314962,0.9555002389786632,0.006024953147167
+grape,5fold_sweep/data/fold1/grape/test/images/351.png,IoU,IoUBCE,0.9092638178466741,0.9546864037399622,0.04542258589328807
+grape,5fold_sweep/data/fold1/grape/test/images/359.png,IoU,IoUBCE,0.9194224279322989,0.939082205799721,0.019659777867422124
+grape,5fold_sweep/data/fold1/grape/test/images/367.png,IoU,IoUBCE,0.9395242948980043,0.953218963927437,0.013694669029432727
+grape,5fold_sweep/data/fold1/grape/test/images/38.png,IoU,IoUBCE,0.9446989687115035,0.9606310159253961,0.01593204721389263
+grape,5fold_sweep/data/fold1/grape/test/images/382.png,IoU,IoUBCE,0.8784210701340162,0.8788750634653166,0.0004539933313004729
+grape,5fold_sweep/data/fold1/grape/test/images/386.png,IoU,IoUBCE,0.8340279657194407,0.9164931334537519,0.08246516773431123
+grape,5fold_sweep/data/fold1/grape/test/images/39.png,IoU,IoUBCE,0.9304630141046194,0.9574151532800339,0.026952139175414502
+grape,5fold_sweep/data/fold1/grape/test/images/393.png,IoU,IoUBCE,0.8198261062191947,0.9299816315782713,0.11015552535907658
+grape,5fold_sweep/data/fold1/grape/test/images/394.png,IoU,IoUBCE,0.8698986456184411,0.9761144484417521,0.106215802823311
+grape,5fold_sweep/data/fold1/grape/test/images/398.png,IoU,IoUBCE,0.8866151774959258,0.9155986069399208,0.028983429443995012
+grape,5fold_sweep/data/fold1/grape/test/images/404.png,IoU,IoUBCE,0.8781317140334495,0.9510474988434191,0.07291578480996963
+grape,5fold_sweep/data/fold1/grape/test/images/412.png,IoU,IoUBCE,0.9380997474229427,0.9609410693635331,0.02284132194059041
+grape,5fold_sweep/data/fold1/grape/test/images/413.png,IoU,IoUBCE,0.9372355449447256,0.9516294209148228,0.014393875970097225
+grape,5fold_sweep/data/fold1/grape/test/images/414.png,IoU,IoUBCE,0.9398664408729271,0.9380743360596204,-0.0017921048133067163
+grape,5fold_sweep/data/fold1/grape/test/images/415.png,IoU,IoUBCE,0.9257796285633946,0.9328741220961643,0.007094493532769697
+grape,5fold_sweep/data/fold1/grape/test/images/417.png,IoU,IoUBCE,0.8567463519438476,0.8967618856368291,0.0400155336929815
+grape,5fold_sweep/data/fold1/grape/test/images/42.png,IoU,IoUBCE,0.9393802545835163,0.9616355686926535,0.02225531410913728
+grape,5fold_sweep/data/fold1/grape/test/images/421.png,IoU,IoUBCE,0.7332520271794857,0.7919318012195729,0.058679774040087174
+grape,5fold_sweep/data/fold1/grape/test/images/431.png,IoU,IoUBCE,0.8498176580917762,0.8973228392965255,0.047505181204749225
+grape,5fold_sweep/data/fold1/grape/test/images/439.png,IoU,IoUBCE,0.8613159090114959,0.8935544449962751,0.032238535984779215
+grape,5fold_sweep/data/fold1/grape/test/images/471.png,IoU,IoUBCE,0.9304564537848922,0.9300867043291744,-0.0003697494557177716
+grape,5fold_sweep/data/fold1/grape/test/images/473.png,IoU,IoUBCE,0.95312883633129,0.9636398448128181,0.010511008481528084
+grape,5fold_sweep/data/fold1/grape/test/images/484.png,IoU,IoUBCE,0.9770006678459929,0.9917154007892629,0.01471473294326997
+grape,5fold_sweep/data/fold1/grape/test/images/491.png,IoU,IoUBCE,0.6928144945439572,0.77433085635957,0.08151636181561284
+grape,5fold_sweep/data/fold1/grape/test/images/492.png,IoU,IoUBCE,0.9023431908619851,0.9083816077572724,0.00603841689528728
+grape,5fold_sweep/data/fold1/grape/test/images/497.png,IoU,IoUBCE,0.9237379267917564,0.9259457034837772,0.0022077766920208797
+grape,5fold_sweep/data/fold1/grape/test/images/499.png,IoU,IoUBCE,0.9142524131188702,0.933390717906076,0.019138304787205795
+grape,5fold_sweep/data/fold1/grape/test/images/502.png,IoU,IoUBCE,0.8143745834259054,0.8388936485812565,0.024519065155351072
+grape,5fold_sweep/data/fold1/grape/test/images/511.png,IoU,IoUBCE,0.8982297255172188,0.9184493914050581,0.0202196658878393
+grape,5fold_sweep/data/fold1/grape/test/images/517.png,IoU,IoUBCE,0.8426378435728258,0.8887895480633345,0.04615170449050876
+grape,5fold_sweep/data/fold1/grape/test/images/526.png,IoU,IoUBCE,0.8325364495972573,0.8844367130681932,0.0519002634709359
+grape,5fold_sweep/data/fold1/grape/test/images/538.png,IoU,IoUBCE,0.8860354457905724,0.9102616507230947,0.024226204932522366
+grape,5fold_sweep/data/fold1/grape/test/images/541.png,IoU,IoUBCE,0.8705743770966172,0.9619965834366883,0.09142220634007103
+grape,5fold_sweep/data/fold1/grape/test/images/554.png,IoU,IoUBCE,0.773022590451213,0.8680175616345829,0.09499497118336986
+grape,5fold_sweep/data/fold1/grape/test/images/563.png,IoU,IoUBCE,0.8690669576110236,0.897143217506464,0.02807625989544038
+grape,5fold_sweep/data/fold1/grape/test/images/569.png,IoU,IoUBCE,0.8951558274209404,0.8959111346204708,0.0007553071995304306
+grape,5fold_sweep/data/fold1/grape/test/images/574.png,IoU,IoUBCE,0.808252704593375,0.9538677211899602,0.14561501659658527
+grape,5fold_sweep/data/fold1/grape/test/images/58.png,IoU,IoUBCE,0.8846300602587455,0.9079573531900491,0.023327292931303645
+grape,5fold_sweep/data/fold1/grape/test/images/580.png,IoU,IoUBCE,0.8426428730040172,0.909808349961824,0.06716547695780684
+grape,5fold_sweep/data/fold1/grape/test/images/585.png,IoU,IoUBCE,0.8008933141022658,0.8812784403372943,0.08038512623502847
+grape,5fold_sweep/data/fold1/grape/test/images/598.png,IoU,IoUBCE,0.9232396048401452,0.929372919123191,0.006133314283045754
+grape,5fold_sweep/data/fold1/grape/test/images/600.png,IoU,IoUBCE,0.8528210302229712,0.9417930944182661,0.08897206419529491
+grape,5fold_sweep/data/fold1/grape/test/images/601.png,IoU,IoUBCE,0.9663748355696461,0.9863563180870075,0.019981482517361426
+grape,5fold_sweep/data/fold1/grape/test/images/603.png,IoU,IoUBCE,0.9474665536971371,0.9647328655863875,0.01726631188925043
+grape,5fold_sweep/data/fold1/grape/test/images/611.png,IoU,IoUBCE,0.8939370225904827,0.8990201067995947,0.0050830842091119655
+grape,5fold_sweep/data/fold1/grape/test/images/613.png,IoU,IoUBCE,0.9191625567495182,0.9473254204207612,0.028162863671242988
+grape,5fold_sweep/data/fold1/grape/test/images/615.png,IoU,IoUBCE,0.9257418676770167,0.9305676864027532,0.004825818725736508
+grape,5fold_sweep/data/fold1/grape/test/images/62.png,IoU,IoUBCE,0.9568126011496177,0.980383246231917,0.023570645082299224
+grape,5fold_sweep/data/fold1/grape/test/images/628.png,IoU,IoUBCE,0.95948210423798,0.9561307980686757,-0.0033513061693042356
+grape,5fold_sweep/data/fold1/grape/test/images/63.png,IoU,IoUBCE,0.9437944029159202,0.9599651062764277,0.01617070336050752
+grape,5fold_sweep/data/fold1/grape/test/images/631.png,IoU,IoUBCE,0.8843866350756733,0.9219933712121212,0.03760673613644794
+grape,5fold_sweep/data/fold1/grape/test/images/632.png,IoU,IoUBCE,0.7888475836431227,0.9423995303181092,0.1535519466749865
+grape,5fold_sweep/data/fold1/grape/test/images/634.png,IoU,IoUBCE,0.9585145592947703,0.9744952912612665,0.015980731966496298
+grape,5fold_sweep/data/fold1/grape/test/images/638.png,IoU,IoUBCE,0.8358094846866585,0.8631233668760772,0.02731388218941866
+grape,5fold_sweep/data/fold1/grape/test/images/642.png,IoU,IoUBCE,0.8968316872985911,0.9404804059611604,0.043648718662569364
+grape,5fold_sweep/data/fold1/grape/test/images/644.png,IoU,IoUBCE,0.6819983363507364,0.7588342953681543,0.07683595901741791
+grape,5fold_sweep/data/fold1/grape/test/images/649.png,IoU,IoUBCE,0.8898424113714796,0.8867149764361477,-0.003127434935331852
+grape,5fold_sweep/data/fold1/grape/test/images/651.png,IoU,IoUBCE,0.9024988894905275,0.8987708767201601,-0.0037280127703673838
+grape,5fold_sweep/data/fold1/grape/test/images/657.png,IoU,IoUBCE,0.8804243238729891,0.9163572889392577,0.03593296506626864
+grape,5fold_sweep/data/fold1/grape/test/images/661.png,IoU,IoUBCE,0.8753159088454476,0.9228824204913658,0.047566511645918186
+grape,5fold_sweep/data/fold1/grape/test/images/667.png,IoU,IoUBCE,0.8728273057329204,0.9186142058703779,0.045786900137457454
+grape,5fold_sweep/data/fold1/grape/test/images/671.png,IoU,IoUBCE,0.5942080136719112,0.6593434901008317,0.06513547642892048
+grape,5fold_sweep/data/fold1/grape/test/images/672.png,IoU,IoUBCE,0.8705109339173882,0.8732714157399091,0.002760481822520866
+grape,5fold_sweep/data/fold1/grape/test/images/674.png,IoU,IoUBCE,0.8455803197639647,0.9121932823502501,0.06661296258628535
+grape,5fold_sweep/data/fold1/grape/test/images/677.png,IoU,IoUBCE,0.8566431214261688,0.8808627423384118,0.024219620912242945
+grape,5fold_sweep/data/fold1/grape/test/images/69.png,IoU,IoUBCE,0.9600744240313607,0.9830838111982073,0.02300938716684664
+grape,5fold_sweep/data/fold1/grape/test/images/690.png,IoU,IoUBCE,0.938992961259214,0.9540867914405398,0.015093830181325707
+grape,5fold_sweep/data/fold1/grape/test/images/691.png,IoU,IoUBCE,0.950158729127201,0.9636337697540351,0.013475040626834134
+grape,5fold_sweep/data/fold1/grape/test/images/693.png,IoU,IoUBCE,0.9701257060518217,0.9819626528041125,0.011836946752290856
+grape,5fold_sweep/data/fold1/grape/test/images/703.png,IoU,IoUBCE,0.8023218249460707,0.8285459452042263,0.02622412025815557
+grape,5fold_sweep/data/fold1/grape/test/images/704.png,IoU,IoUBCE,0.8497936530525118,0.9295136166876853,0.07971996363517353
+grape,5fold_sweep/data/fold1/grape/test/images/705.png,IoU,IoUBCE,0.9223440754413897,0.9371033100651837,0.014759234623793915
+grape,5fold_sweep/data/fold1/grape/test/images/709.png,IoU,IoUBCE,0.8501760905979449,0.8628311975965446,0.01265510699859973
+grape,5fold_sweep/data/fold1/grape/test/images/715.png,IoU,IoUBCE,0.9671741593213783,0.9797462443023791,0.01257208498100082
+grape,5fold_sweep/data/fold1/grape/test/images/720.png,IoU,IoUBCE,0.8849299168146885,0.8862215553888472,0.0012916385741587044
+grape,5fold_sweep/data/fold1/grape/test/images/727.png,IoU,IoUBCE,0.9151252657302367,0.951928505133431,0.0368032394031943
+grape,5fold_sweep/data/fold1/grape/test/images/73.png,IoU,IoUBCE,0.9117158532288643,0.941480927069987,0.029765073841122702
+grape,5fold_sweep/data/fold1/grape/test/images/730.png,IoU,IoUBCE,0.8293099089989889,0.8809024548863726,0.05159254588738371
+grape,5fold_sweep/data/fold1/grape/test/images/731.png,IoU,IoUBCE,0.9415899293820145,0.9688655045525697,0.027275575170555233
+grape,5fold_sweep/data/fold1/grape/test/images/732.png,IoU,IoUBCE,0.9149839460312952,0.9525443917503033,0.03756044571900807
+grape,5fold_sweep/data/fold1/grape/test/images/745.png,IoU,IoUBCE,0.9240163772628576,0.9590955131172063,0.03507913585434874
+grape,5fold_sweep/data/fold1/grape/test/images/748.png,IoU,IoUBCE,0.8980992578483802,0.8969228849796409,-0.0011763728687392838
+grape,5fold_sweep/data/fold1/grape/test/images/749.png,IoU,IoUBCE,0.9142209397350443,0.949947128697391,0.035726188962346694
+grape,5fold_sweep/data/fold1/grape/test/images/754.png,IoU,IoUBCE,0.9615416997159607,0.970984164802931,0.00944246508697033
+grape,5fold_sweep/data/fold1/grape/test/images/755.png,IoU,IoUBCE,0.9377788928513826,0.9478460519270734,0.01006715907569078
+grape,5fold_sweep/data/fold1/grape/test/images/758.png,IoU,IoUBCE,0.8323734317118161,0.9745753643555739,0.1422019326437578
+grape,5fold_sweep/data/fold1/grape/test/images/771.png,IoU,IoUBCE,0.9321233580757959,0.9475459508904325,0.015422592814636538
+grape,5fold_sweep/data/fold1/grape/test/images/776.png,IoU,IoUBCE,0.9393777117855034,0.9240485355221902,-0.015329176263313204
+grape,5fold_sweep/data/fold1/grape/test/images/778.png,IoU,IoUBCE,0.8993285241393076,0.9266748186375616,0.027346294498253987
+grape,5fold_sweep/data/fold1/grape/test/images/779.png,IoU,IoUBCE,0.8797618281891775,0.9396835544190507,0.05992172622987324
+grape,5fold_sweep/data/fold1/grape/test/images/784.png,IoU,IoUBCE,0.8442694105357117,0.8964151337260513,0.05214572319033961
+grape,5fold_sweep/data/fold1/grape/test/images/789.png,IoU,IoUBCE,0.9513304364948126,0.9417825027074604,-0.009547933787352192
+grape,5fold_sweep/data/fold1/grape/test/images/798.png,IoU,IoUBCE,0.9089828431372549,0.9177770962823464,0.008794253145091524
+grape,5fold_sweep/data/fold1/grape/test/images/809.png,IoU,IoUBCE,0.9468860663700739,0.9658725246791064,0.01898645830903256
+grape,5fold_sweep/data/fold1/grape/test/images/826.png,IoU,IoUBCE,0.9034650809264062,0.9104715160891639,0.007006435162757674
+grape,5fold_sweep/data/fold1/grape/test/images/827.png,IoU,IoUBCE,0.9223126804673012,0.9326564705825957,0.010343790115294516
+grape,5fold_sweep/data/fold1/grape/test/images/829.png,IoU,IoUBCE,0.8390729120350058,0.8526832291067284,0.013610317071722666
+grape,5fold_sweep/data/fold1/grape/test/images/833.png,IoU,IoUBCE,0.9110170534792993,0.948600654033244,0.03758360055394472
+grape,5fold_sweep/data/fold1/grape/test/images/834.png,IoU,IoUBCE,0.886583331183295,0.9562612580535577,0.06967792687026264
+grape,5fold_sweep/data/fold1/grape/test/images/843.png,IoU,IoUBCE,0.8512520408121301,0.8656998077931155,0.014447766980985377
+grape,5fold_sweep/data/fold1/grape/test/images/847.png,IoU,IoUBCE,0.8776687716132913,0.8458248753473523,-0.031843896265938976
+grape,5fold_sweep/data/fold1/grape/test/images/855.png,IoU,IoUBCE,0.9188382001686459,0.9614596621438788,0.042621461975232866
+grape,5fold_sweep/data/fold1/grape/test/images/858.png,IoU,IoUBCE,0.9196538396356897,0.9390789198478245,0.01942508021213485
+grape,5fold_sweep/data/fold1/grape/test/images/859.png,IoU,IoUBCE,0.9663989515481471,0.9732083824910829,0.006809430942935735
+grape,5fold_sweep/data/fold1/grape/test/images/871.png,IoU,IoUBCE,0.9318527610357643,0.9614434186088714,0.029590657573107082
+grape,5fold_sweep/data/fold1/grape/test/images/876.png,IoU,IoUBCE,0.8381506523359283,0.8802789913390051,0.042128339003076776
+grape,5fold_sweep/data/fold1/grape/test/images/877.png,IoU,IoUBCE,0.9383304251068457,0.9679866488547334,0.029656223747887678
+grape,5fold_sweep/data/fold1/grape/test/images/884.png,IoU,IoUBCE,0.9113513227092689,0.9373398193974738,0.02598849668820491
+grape,5fold_sweep/data/fold1/grape/test/images/896.png,IoU,IoUBCE,0.6948552067688112,0.8846047749962032,0.18974956822739197
+grape,5fold_sweep/data/fold1/grape/test/images/900.png,IoU,IoUBCE,0.9384410522525818,0.9583750858245653,0.019934033571983534
+grape,5fold_sweep/data/fold1/grape/test/images/906.png,IoU,IoUBCE,0.8632424170487816,0.9608500229799101,0.0976076059311285
+grape,5fold_sweep/data/fold1/grape/test/images/914.png,IoU,IoUBCE,0.9006746020418843,0.9495122887089282,0.04883768666704391
+grape,5fold_sweep/data/fold1/grape/test/images/919.png,IoU,IoUBCE,0.937438765593701,0.970158677754163,0.032719912160461995
+grape,5fold_sweep/data/fold1/grape/test/images/929.png,IoU,IoUBCE,0.8765799354907522,0.9503317529134061,0.07375181742265391
+grape,5fold_sweep/data/fold1/grape/test/images/938.png,IoU,IoUBCE,0.8813441324738776,0.9013367240900788,0.01999259161620126
+grape,5fold_sweep/data/fold1/grape/test/images/940.png,IoU,IoUBCE,0.8887836758405344,0.8817970399695374,-0.0069866358709970156
+grape,5fold_sweep/data/fold1/grape/test/images/941.png,IoU,IoUBCE,0.5847599924593484,0.5621041331186258,-0.02265585934072256
+grape,5fold_sweep/data/fold1/grape/test/images/951.png,IoU,IoUBCE,0.9540309216329634,0.9784779469626936,0.0244470253297302
+grape,5fold_sweep/data/fold1/grape/test/images/958.png,IoU,IoUBCE,0.8719513701167722,0.9046711339717058,0.03271976385493369
+grape,5fold_sweep/data/fold1/grape/test/images/965.png,IoU,IoUBCE,0.885865032613753,0.9344626844084466,0.04859765179469355
+grape,5fold_sweep/data/fold1/grape/test/images/967.png,IoU,IoUBCE,0.9308437053133398,0.9534196985763207,0.022575993262980876
+grape,5fold_sweep/data/fold1/grape/test/images/969.png,IoU,IoUBCE,0.9421124720766756,0.9749019151119879,0.03278944303531228
+grape,5fold_sweep/data/fold1/grape/test/images/972.png,IoU,IoUBCE,0.7879750143745753,0.8506944760690377,0.06271946169446241
+grape,5fold_sweep/data/fold1/grape/test/images/984.png,IoU,IoUBCE,0.9249284174730894,0.9499481828733058,0.025019765400216443
+grape,5fold_sweep/data/fold1/grape/test/images/990.png,IoU,IoUBCE,0.9212682745134556,0.9623137682521177,0.041045493738662064

@@ -1,0 +1,77 @@
+DEVICE: cuda
+SEED: 3407
+SAVE_DIR: /data/project/2026summer/platform/work/choi_inhun/정보과학회/261020_5fold_100ep/runs/blueberry_lightham_mit_b2_BinBCEFocal_s3407_f5
+MODEL:
+  NAME: LightHam
+  BACKBONE: MiT-B2
+  PRETRAINED: /data/project/2026summer/kds0206/weights/mit_b2.pth
+DATASET:
+  NAME: OrchardBinaryDataset
+  ROOT: /data/project/2026summer/platform/work/choi_inhun/정보과학회/5fold_sweep/data/fold5/blueberry
+  IGNORE_LABEL: 255
+TRAIN:
+  IMAGE_SIZE:
+  - 512
+  - 512
+  BATCH_SIZE: 8
+  EPOCHS: 100
+  AUGMENT: true
+  AUGMENTATIONS:
+    HORIZONTAL_FLIP:
+      ENABLE: true
+      P: 0.5
+    ROTATION:
+      ENABLE: false
+    RANDOM_CROP:
+      ENABLE: true
+  AMP: false
+  DDP: false
+  NUM_WORKERS: 4
+  ACCUM_ENABLE: false
+  ACCUM_STEPS: 1
+  EARLY_STOP:
+    ENABLE: true
+    MONITOR: val_fg_dice
+    IOU_CLASS: 1
+    PATIENCE: 20
+    MIN_DELTA: 0.0
+    CHECK_INTERVAL: 1
+    START_EPOCH: 0
+  EVAL_TRAIN_SPLIT:
+    ENABLE: false
+  TEST_DURING_TRAIN:
+    ENABLE: false
+    INTERVAL: 5
+LOSS:
+  NAME: BinBCEFocal
+  CLS_WEIGHTS: false
+  ALPHA: 0.8
+  GAMMA: 0.2
+  SMOOTH: 1.0e-06
+OPTIMIZER:
+  NAME: adamw
+  LR: 0.0001
+  WEIGHT_DECAY: 0.01
+SCHEDULER:
+  NAME: warmuppolylr
+  POWER: 0.0
+  WARMUP: 0
+  WARMUP_RATIO: 1.0
+EVAL:
+  MODEL_PATH: ''
+  IMAGE_SIZE: &id001
+  - 1920
+  - 1920
+  AUGMENT: false
+  CROP: true
+  MSF:
+    ENABLE: false
+    FLIP: true
+    SCALES:
+    - 1.0
+TEST:
+  MODEL_PATH: ''
+  FILE: ''
+  IMAGE_SIZE: *id001
+  AUGMENT: false
+  OVERLAY: false

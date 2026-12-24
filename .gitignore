@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env*
+*.pth
+*.pt
+*.npz
+*.parquet
+*.log
+nohup.out
+runs/
+data/
+output/
+.gradio/

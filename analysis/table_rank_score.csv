@@ -1,0 +1,11 @@
+﻿,Dice,IoU,Precision,Recall
+IoU,0,0,0,0
+Dice,0,0,0,0
+BCE,6,6,12,2
+Focal,3,3,8,4
+IoUDice,0,0,1,1
+IoUBCE,17,17,5,19
+IoUFocal,11,11,6,17
+DiceBCE,8,8,8,7
+DiceFocal,4,4,4,3
+BCEFocal,5,5,10,1

@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "created_utc": "2026-10-12T05:40:46.026975+00:00",
+ "generator": "/data/project/2026summer/platform/work/choi_inhun/정보과학회/5fold_split/make_5fold_split.py",
+ "seed": 3407,
+ "source_split": "/data/project/2026summer/kds0206/protocol_splits_candidate/v8_loss_seed3407",
+ "grape_removed_list": "/data/project/2026summer/platform/work/choi_inhun/dup_audit_260917/grape_embed_only_261002/261003_grape_전체_삭제번호_692.txt",
+ "data_root": "/data/project/2026summer/kds0206/datasets_merged_260929",
+ "rule": "겹 k: 시험 = 등분 2k-1, 2k / 검증 = 등분 (2k mod 10)+1 / 학습 = 나머지. 겹 1 = 기존 고정 분할",
+ "datasets": {
+  "blueberry": {
+   "total": 998,
+   "source_total": 998,
+   "groups": 253,
+   "images_per_decile": {
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 100,
+    "5": 100,
+    "6": 100,
+    "7": 100,
+    "8": 100,
+    "9": 99,
+    "10": 99
+   },
+   "images_per_fold": {
+    "fold1": {
+     "train": 698,
+     "val": 100,
+     "test": 200
+    },
+    "fold2": {
+     "train": 698,
+     "val": 100,
+     "test": 200
+    },
+    "fold3": {
+     "train": 698,
+     "val": 100,
+     "test": 200
+    },
+    "fold4": {
+     "train": 699,
+     "val": 99,
+     "test": 200
+    },
+    "fold5": {
+     "train": 700,
+     "val": 100,
+     "test": 198
+    }
+   },
+   "groups_per_fold_test": {
+    "fold1": 50,
+    "fold2": 47,
+    "fold3": 52,
+    "fold4": 52,
+    "fold5": 52
+   }
+  },
+  "peach": {
+   "total": 123,
+   "source_total": 123,
+   "groups": 122,
+   "images_per_decile": {
+    "1": 13,
+    "2": 12,
+    "3": 13,
+    "4": 13,
+    "5": 12,
+    "6": 12,
+    "7": 12,
+    "8": 12,
+    "9": 12,
+    "10": 12
+   },
+   "images_per_fold": {
+    "fold1": {
+     "train": 85,
+     "val": 13,
+     "test": 25
+    },
+    "fold2": {
+     "train": 85,
+     "val": 12,
+     "test": 26
+    },
+    "fold3": {
+     "train": 87,
+     "val": 12,
+     "test": 24
+    },
+    "fold4": {
+     "train": 87,
+     "val": 12,
+     "test": 24
+    },
+    "fold5": {
+     "train": 86,
+     "val": 13,
+     "test": 24
+    }
+   },
+   "groups_per_fold_test": {
+    "fold1": 25,
+    "fold2": 25,
+    "fold3": 24,
+    "fold4": 24,
+    "fold5": 24
+   }
+  },
+  "grape": {
+   "total": 1810,
+   "source_total": 2294,
+   "groups": 1788,
+   "images_per_decile": {
+    "1": 182,
+    "2": 182,
+    "3": 181,
+    "4": 181,
+    "5": 181,
+    "6": 181,
+    "7": 181,
+    "8": 181,
+    "9": 180,
+    "10": 180
+   },
+   "images_per_fold": {
+    "fold1": {
+     "train": 1265,
+     "val": 181,
+     "test": 364
+    },
+    "fold2": {
+     "train": 1267,
+     "val": 181,
+     "test": 362
+    },
+    "fold3": {
+     "train": 1267,
+     "val": 181,
+     "test": 362
+    },
+    "fold4": {
+     "train": 1268,
+     "val": 180,
+     "test": 362
+    },
+    "fold5": {
+     "train": 1268,
+     "val": 182,
+     "test": 360
+    }
+   },
+   "groups_per_fold_test": {
+    "fold1": 358,
+    "fold2": 358,
+    "fold3": 358,
+    "fold4": 358,
+    "fold5": 356
+   }
+  }
+ }
+}
